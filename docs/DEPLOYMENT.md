@@ -298,7 +298,7 @@ To repeat it:
 2. Signed in: Lighthouse has no login, so send your session cookie. Sign in, copy the cookie whose name starts with `sb-` and ends with `-auth-token` (two cookies, `.0` and `.1`, when it is long) from your browser's developer tools, put them in a JSON file as `{"Cookie":"<name>.0=<value>; <name>.1=<value>"}`, and pass it with `--extra-headers=./headers.json`. Treat that file like a password, delete it afterwards and sign out to revoke the session.
 3. Expect run-to-run differences of a few points. Repeat a page three times before reading anything into a change.
 
-Quality gates to run before every deploy (there is no hosted CI; see the README): type-check, lint, unit tests, pgTAP, Playwright on desktop and a phone (including an axe accessibility scan), `npm run check:bundle`, and `npm run check:budget`.
+Quality gates before every deploy (see the README): type-check, lint and unit tests run in `.github/workflows/ci.yml` on every change; pgTAP, Playwright on desktop and a phone (including an axe accessibility scan), `npm run check:bundle` and `npm run check:budget` need a local Supabase and are run by hand.
 
 **Route budget.** `npm run check:budget` (after a build) fails if any route's first-load JavaScript grew more than 5% (and 8 KB) over `scripts/route-budgets.json`. If you add JavaScript on purpose, run `npm run check:budget -- --update` in the same commit and say why. The table above is from the original measurement; the budget file is the current truth.
 
