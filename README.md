@@ -7,6 +7,7 @@
 Know who to contact next. Find real, recent jobs from employers' own career pages. Track every application, and every follow-up.
 
 [![Live app](https://img.shields.io/badge/live%20app-open-1f66c1?style=for-the-badge&logo=vercel&logoColor=white)](https://linkedin-network-growth-assistance.vercel.app)
+[![CI](https://img.shields.io/github/actions/workflow/status/ShervinBabaei2007/Network-Growth-Assistance/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/ShervinBabaei2007/Network-Growth-Assistance/actions/workflows/ci.yml)
 ![Unit tests](https://img.shields.io/badge/unit%20tests-1564%20passing-2da44e?style=flat-square)
 ![Database tests](https://img.shields.io/badge/pgTAP-305%20passing-2da44e?style=flat-square)
 ![End to end](https://img.shields.io/badge/e2e-134%20tests-2da44e?style=flat-square)
